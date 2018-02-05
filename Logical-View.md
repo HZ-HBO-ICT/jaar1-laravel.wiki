@@ -20,7 +20,7 @@ Een Model is verantwoordelijk voor het onthouden van data. In Laravel zijn die g
 ### Views
 Een View is verantwoordelijk voor de visuele representatie van de data, dus in feite het maken van de HTML-codes die de webpagina gaat vormen. De gebruikte template (AdminLTE) en template engine (blade) schrijft voor dat de volgende structuur moet worden gebruikt:
 
-![view-hierarchy](/uploads/e419fd722b3acbfac955971e76ec4d87/view-hierarchy.png)
+![view-hierarchy](images/view-hierarchy.png)
 
 ### Controllers
 De Controller is verantwoordelijk voor het coördineren van Models en Views, zodat bij elke HTTP request de juiste views worden gecombineerd met de juiste data en dat de database op de juiste manier wordt aangepast. Onder deze verantwoordelijkheid vallen de volgende taken:
@@ -44,4 +44,4 @@ Een repository kan ook worden toegepast als dezelfde logica (bv. filters) op mee
 Een Service klasse is verantwoordelijk voor een taak die in principe niets met de database te maken heeft. Denk hierbij aan het versturen van notificaties, het aanroepen van een API van een andere applicatie, etc.
 
 Het volgende communicatiediagram toont een voorbeeld hoe een BookRepository, aangestuurd vanuit een BookController samenwerkt met meerdere Services bij het creëren van een nieuw Book model.
-![comm-repository-service](/uploads/484c39dff93617d08350c8bf63fb7690/comm-repository-service.png)
+![comm-repository-service](images/comm-repository-service.png)
