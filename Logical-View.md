@@ -3,7 +3,7 @@
 ## MVC, Repositories en Services
 
 Klassediagram van een voorbeeld van een set met model, views controller en repository:
-![mvc-repository](/uploads/ef6af696d13ace0521da335d9c20bd38/mvc-repository.png)
+![mvc-repository](images/mvc-repository.png)
 
 ### Routers
 Routers zijn componenten waardoor het Laravel Framework binnenkomende HTTP requests verwerkt tot HTTP responses. In principe houdt dit altijd in dat een methode wordt aangeroepen op een Controller-object. Laravel kent standaard de volgende routing bestanden:
