@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## MVC, Repositories en Services
 
 Klassediagram van een voorbeeld van een set met model, views controller en repository:
