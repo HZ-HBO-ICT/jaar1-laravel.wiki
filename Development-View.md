@@ -8,5 +8,5 @@
 
 De volgende onderdelen zijn van belang in dit viewpoint
 * [Aanwijzingen voor de installatie](installatie)
-* [Aanwijzingen voor de Userinterface](userinterface)
+* [Aanwijzingen voor de Userinterface](Aanwijzingen-voor-de-Userinterface)
 * [Aanwijzingen voor het programmeren](coding)
