@@ -2,6 +2,6 @@ Dit is het globaal technisch ontwerp van deze applicatie. Dit document is gebase
 * [Logical View](logical-view)
 * [Physical View](physical-view)
 * Security View
-* Data View
+* [Data View](data-view)
 * [Development View](development-view)
 * Scenario’s View
