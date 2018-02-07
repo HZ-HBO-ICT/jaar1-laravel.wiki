@@ -55,3 +55,10 @@ Ten slotte moeten de views worden gepubliceerd door de stappen uit hoofdstuk 7 v
 Voer de aanwijzingen uit voor de installatie via Composer voor Laravel 5.*.
 
 Kopieer vervolgens de map `vendor/caouecs/laravel-lang/src/nl` naar `resources/lang`, zodat daarbinnen twee mapjes staan: en en nl.
+
+## .gitignore bestand
+In .gitignore staat regels over welke folders en bestanden door Git mogen worden genegeerd. De basis Laravel .gitignore bevat al alles waar Laravel rekening mee houdt, waaronder:
+- .ENV bestand, dat voor elke werk/productieomgeving uniek moet zijn
+- storage folder
+
+Deze regels zeggen echter niets over IDE verwante bestanden. Daarom is het beter om het volgende .gitignore bestand te gebruiken: [link naar gist](https://gist.github.com/dwaard/dff3bd1305d322af9ba531d5c8a80d08). Download dit bestand ne vervang het originele .gitignore bestand voor dit bestand.
